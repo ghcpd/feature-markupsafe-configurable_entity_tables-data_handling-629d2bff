@@ -7,7 +7,7 @@ ESCAPE_ENTITIES: tuple[tuple[str, str], ...] = (
     (">", "&gt;"),
     ("<", "&lt;"),
     ("'", "&#39;"),
-    ('"', "&quot;"),
+    ('"', "&#34;"),
 )
 
 # Named entity reference table – uses ``&apos;`` and ``&quot;`` which
